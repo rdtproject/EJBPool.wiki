@@ -1,11 +1,15 @@
 * Run Integration Tests profile:
-`mvn clean install -P integrationTests-wildfly`
+```bash
+mvn clean install -P integrationTests-wildfly
+```
 
 * Run default profile (excluding Integration Tests):
-`mvn clean install`
+```bash
+mvn clean install
+```
 
 * Default profile:
-```java
+```xml
 <profile>
 	<id>skip-int-tests</id>
 	<activation>
