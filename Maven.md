@@ -5,8 +5,7 @@
 `mvn clean install`
 
 * Default profile:
-`
-	<profiles>
+```java
 		<profile>
 			<id>skip-int-tests</id>
 			<activation>
@@ -20,11 +19,4 @@
 				</plugins>
 			</build>
 		</profile>
-`
-
-
-```javascript
-function test() {
-    console.log('Test passed!');
-}
 ```
