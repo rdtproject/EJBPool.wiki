@@ -8,7 +8,7 @@ mvn clean install -P integrationTests-wildfly
 mvn clean install
 ```
 
-* Default profile:
+* Default profile (skipping long running int tests):
 ```xml
 <profile>
 	<id>skip-int-tests</id>
@@ -16,11 +16,7 @@ mvn clean install
 		<activeByDefault>true</activeByDefault>
 	</activation>
 	<build>
-		<plugins>
-			<plugin>
-                            ...
-			</plugin>
-		</plugins>
+             ...
 	</build>
 </profile>
 ```
