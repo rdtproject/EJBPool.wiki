@@ -6,17 +6,17 @@
 
 * Default profile:
 ```java
-		<profile>
-			<id>skip-int-tests</id>
-			<activation>
-				<activeByDefault>true</activeByDefault>
-			</activation>
-			<build>
-				<plugins>
-					<plugin>
-                                              ...
-					</plugin>
-				</plugins>
-			</build>
-		</profile>
+<profile>
+	<id>skip-int-tests</id>
+	<activation>
+		<activeByDefault>true</activeByDefault>
+	</activation>
+	<build>
+		<plugins>
+			<plugin>
+                            ...
+			</plugin>
+		</plugins>
+	</build>
+</profile>
 ```
