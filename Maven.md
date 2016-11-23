@@ -21,3 +21,10 @@
 			</build>
 		</profile>
 `
+
+
+```javascript
+function test() {
+    console.log('Test passed!');
+}
+```
