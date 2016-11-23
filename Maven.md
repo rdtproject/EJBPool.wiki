@@ -1,10 +1,10 @@
 * Run Integration Tests profile:
-```bash
+```xml
 mvn clean install -P integrationTests-wildfly
 ```
 
 * Run default profile (excluding Integration Tests):
-```bash
+```xml
 mvn clean install
 ```
 
