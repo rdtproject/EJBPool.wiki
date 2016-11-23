@@ -2,10 +2,10 @@
 `mvn clean install -P integrationTests-wildfly`
 
 * Run default profile (excluding Integration Tests):
-'mvn clean install'
+`mvn clean install`
 
 * Default profile:
-'
+`
 	<profiles>
 		<profile>
 			<id>skip-int-tests</id>
@@ -20,5 +20,4 @@
 				</plugins>
 			</build>
 		</profile>
-
-'
+`
