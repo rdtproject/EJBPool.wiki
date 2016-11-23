@@ -1,1 +1,1 @@
-My cust footer
+[Home](https://github.com/rdtproject/ER/wiki)
