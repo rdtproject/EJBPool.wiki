@@ -1,3 +1,7 @@
+First steps
+    sudo -u postgres psql postgres
+    alter user postgres with password 'postgres';
+
 Installation
 
 Ubuntu's default repositories contain Postgres packages, so we can install these easily using the apt packaging system.
