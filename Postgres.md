@@ -1,6 +1,8 @@
-First steps
-    sudo -u postgres psql postgres
-    alter user postgres with password 'postgres';
+First steps - Ubuntu
+```
+   sudo -u postgres psql postgres
+   alter user postgres with password 'postgres';
+```
 
 Installation
 
